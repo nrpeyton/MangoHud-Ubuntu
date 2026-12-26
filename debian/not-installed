@@ -1,0 +1,10 @@
+usr/bin/basuctl
+usr/include/basu/_sd-common.h
+usr/include/basu/sd-bus-protocol.h
+usr/include/basu/sd-bus-vtable.h
+usr/include/basu/sd-bus.h
+usr/include/basu/sd-id128.h
+usr/include/vkroots.h
+usr/lib/${DEB_HOST_MULTIARCH}/libbasu.a
+usr/lib/${DEB_HOST_MULTIARCH}/pkgconfig/basu.pc
+usr/lib/${DEB_HOST_MULTIARCH}/pkgconfig/vkroots.pc
