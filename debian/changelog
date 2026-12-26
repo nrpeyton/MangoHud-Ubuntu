@@ -1,8 +1,8 @@
-mangohud (0.8.5~rc2+dfsg-0~peyton1) UNRELEASED; urgency=medium
+mangohud (0.8.5~rc2+dfsg-0~peyton1) resolute; urgency=medium
 
   * Update packaging for upstream MangoHud 0.8.5-rc2.
 
- -- Nicholas Peyton <opensource@peyton.org.uk>  Sat, 26 Dec 2026 18:49:50 +0000
+ -- Nicholas Peyton <opensource@peyton.org.uk>  Sat, 26 Dec 2026 22:43:41 +0000
 
 mangohud (0.8.2~rc2-1) unstable; urgency=medium
 

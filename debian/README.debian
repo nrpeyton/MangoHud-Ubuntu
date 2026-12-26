@@ -8,6 +8,22 @@ The NVIDIA runtime library is loaded dynamically when available.
 
 Classic additionally supports XNVCtrl through libxnvctrl0.
 
+
+Optional CPU power monitoring
+-----------------------------
+
+MangoHud Next may require additional privileges to read RAPL
+energy counters. To enable this functionality, run:
+
+    sudo setcap cap_dac_read_search=ep /usr/bin/mangohud-server
+
+This grants the server permission to bypass normal file read
+and directory search restrictions. The capability is dropped
+after opening the counters.
+
+Repeat after package upgrades if required.
+
+
 Steam launch options:
     mangohud %command%
     mangohud-next %command%
