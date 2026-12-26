@@ -1,0 +1,151 @@
+mangohud (0.8.2~rc2-1) unstable; urgency=medium
+
+  * New upstream version 0.8.2-rc2 (Closes: #1113924)
+  * d/gbp.conf: enable pristine-tar
+  * d/control: Remove unnecessary build dependencies
+
+ -- Ilya Orlov <ilyaorlov124@gmail.com>  Sat, 15 Nov 2025 00:05:26 +0500
+
+mangohud (0.8.1-3) unstable; urgency=medium
+
+  * Add :native to python3-mako build dependency (allows cross-compilation)
+  * Add appstream build dependency for metainfo test
+  * mangohud properly Recommends mangohudctl now
+  * mangohud:amd64 Recommends mangohud:i386
+  * Add mangoplot package
+  * Reuse description for binary packages
+
+ -- Ilya Orlov <ilyaorlov124@gmail.com>  Fri, 15 Aug 2025 00:00:03 +0500
+
+mangohud (0.8.1-2) unstable; urgency=medium
+
+  * Upload to unstable (Closes: #1100366)
+  * d/control: add myself to uploaders, formatting
+  * d/copyright: fix lintian superfluous-file-pattern
+
+ -- Ilya Orlov <ilyaorlov124@gmail.com>  Mon, 11 Aug 2025 22:00:26 +0400
+
+mangohud (0.8.1-1) experimental; urgency=medium
+
+  * New upstream version 0.8.1
+  * Update standards to 4.7.2, no changes needed
+  * Drop riscv64 build patch
+
+ -- Safir Secerovic <sapphire@linux.org.ba>  Wed, 28 May 2025 02:20:51 -0600
+
+mangohud (0.7.2-2) unstable; urgency=medium
+
+  * Team Upload
+  * Use canonical address for Games Team
+
+  [Bo YU]
+  * Backport commit from upstream to fix crash on riscv64. (Closes: #1084946)
+
+ -- Alexandre Detiste <tchet@debian.org>  Mon, 10 Feb 2025 21:24:14 +0100
+
+mangohud (0.7.2-1) unstable; urgency=medium
+
+  * New upstream version 0.7.2
+  * Added libxkbcommon-dev to the build-deps
+
+ -- Safir Secerovic <sapphire@linux.org.ba>  Mon, 02 Sep 2024 18:31:14 -0600
+
+mangohud (0.7.1.1-1) unstable; urgency=medium
+
+  * New upstream version 0.7.1
+  * New binary package: mangoplot (temporarily disabled)
+  * Added runtime dependencies to mangoplot:
+    python3, python3-numpy, python3-matplotlib
+  * Removed 01-vulkan_manifest_fix.patch
+  * Added patch:
+    02-mangoplot_use_python3.patch
+  * Added libMangoHud_opengl.so to debian/mangohud.install
+  * Substituded pkg-config with pkgconf
+
+ -- Safir Secerovic <sapphire@linux.org.ba>  Sun, 24 Mar 2024 22:06:57 -0600
+
+mangohud (0.6.9.1-2) unstable; urgency=medium
+
+  [ Safir Secerovic ]
+  * a/p/01-vulkan_manifest_fix.patch:
+    Compatiblity fix with latest Mesa Vulkan versions
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Wed, 09 Aug 2023 17:50:30 +0200
+
+mangohud (0.6.9.1-1) unstable; urgency=medium
+
+  * New upstream version 0.6.9.1 (Closes: #1037769)
+  * Update standards version to 4.6.2, no changes needed
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Tue, 18 Jul 2023 22:10:11 +0200
+
+mangohud (0.6.8-2) unstable; urgency=medium
+
+  * Fix watch file due to GitHub changes
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Wed, 09 Nov 2022 22:32:25 +0100
+
+mangohud (0.6.8-1) unstable; urgency=medium
+
+  * New upstream version 0.6.8 (Closes: #1016209)
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Mon, 01 Aug 2022 10:25:18 +0200
+
+mangohud (0.6.7.1-1) unstable; urgency=medium
+
+  * New upstream version 0.6.7.1
+  * Update standards version to 4.6.1, no changes needed
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Tue, 05 Jul 2022 11:50:00 +0200
+
+mangohud (0.6.7-2) unstable; urgency=medium
+
+  * Team upload
+  * d/p/Build-mangoapp-and-mangohudctl-for-any-CPU-architecture.patch:
+    Fix FTBFS on 32-bit architectures by building mangohudctl and mangoapp
+    there too
+
+ -- Simon McVittie <smcv@debian.org>  Thu, 12 May 2022 13:37:47 +0100
+
+mangohud (0.6.7-1) unstable; urgency=medium
+
+  * New upstream version 0.6.7
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Wed, 04 May 2022 21:47:31 +0200
+
+mangohud (0.6.6-1) unstable; urgency=medium
+
+  * New upstream version 0.6.6
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Thu, 28 Oct 2021 11:33:42 +0200
+
+mangohud (0.6.5-2) unstable; urgency=medium
+
+  * Update standards version to 4.6.0.1, no changes needed
+  * Upload to unstable
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Wed, 13 Oct 2021 14:19:31 +0200
+
+mangohud (0.6.5-1) experimental; urgency=medium
+
+  * New upstream version 0.6.5
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Thu, 08 Jul 2021 21:55:39 +0200
+
+mangohud (0.6.4-1) experimental; urgency=medium
+
+  * New upstream version 0.6.4
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Thu, 24 Jun 2021 17:16:26 +0200
+
+mangohud (0.6.3-1) experimental; urgency=medium
+
+  * New upstream version 0.6.3
+
+ -- Stephan Lachnit <stephanlachnit@debian.org>  Mon, 14 Jun 2021 20:45:49 +0200
+
+mangohud (0.6.1-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #954844)
+
+ -- Stephan Lachnit <stephanlachnit@protonmail.com>  Sun, 29 Nov 2020 20:52:47 +0100
