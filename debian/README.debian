@@ -1,11 +1,19 @@
-mangohud for Debian
-----------------
+MangoHud for Ubuntu
+------------------
 
-Upstream includes a file include/nvml.h, which is probably non-free. However,
-upstream offers two tarballs, one with this file, and one without it. In
-Debian, we use the DFSG variant of the upstream tarballs. If one wants to use
-Nvidia's ML library, it's as simple as adding libnvidia-ml-dev to the build
-dependencies and change -Dwith_nvml=disabled to -Dwith_nvml=system in the
-rules file.
+Includes MangoHud Classic and MangoHud Next for Ubuntu 26.04 (amd64 only).
 
- -- Stephan Lachnit <stephanlachnit@protonmail.com>  Fri, 30 Oct 2020 13:28:02 +0100
+NVML support is enabled using system-provided headers.
+The NVIDIA runtime library is loaded dynamically when available.
+
+Classic additionally supports XNVCtrl through libxnvctrl0.
+
+Steam launch options:
+    mangohud %command%
+    mangohud-next %command%
+
+Configuration:
+    ~/.config/MangoHud/MangoHud.conf
+    ~/.config/MangoHud/MangoHud.yml
+
+ -- Nicholas Peyton <opensource@peyton.org.uk>

@@ -42,13 +42,11 @@ Description: Vulkan/OpenGL overlay for monitoring FPS, temperatures, CPU/GPU loa
 
 Package: mangohud
 Section: misc
-Architecture: any
-Multi-Arch: same
+Architecture: amd64
 Depends:
  ${misc:Depends},
  ${shlibs:Depends},
 Recommends:
- mangohud:i386 [amd64],
  mangohudctl,
  mangoplot,
 Suggests:
@@ -57,13 +55,18 @@ Suggests:
 Description: ${source:Synopsis}
  ${source:Extended-Description}
  .
- This package includes the libraries for MangoHud and includes a script called
- mangohud to start it on any OpenGL or Vulkan application.
- To get data for Nvidia GPUs, you need to install libxnvctrl0.
+ This package includes MangoHud Classic and MangoHud Next,
+ providing performance monitoring overlays for Vulkan and
+ OpenGL applications.
+ .
+ NVIDIA GPU monitoring is supported through NVML when the
+ appropriate NVIDIA driver libraries are available.
+ Additional XNVCtrl functionality is available through
+ the optional libxnvctrl0 package.
 
 Package: mangoapp
 Section: misc
-Architecture: any
+Architecture: amd64
 Multi-Arch: no
 Depends:
  mangohud (= ${binary:Version}),
@@ -79,7 +82,7 @@ Description: Application to render MangoHud with gamescope
 
 Package: mangohudctl
 Section: misc
-Architecture: any
+Architecture: amd64
 Multi-Arch: no
 Depends:
  mangohud (= ${binary:Version}),

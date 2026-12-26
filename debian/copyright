@@ -27,7 +27,7 @@ License: MIT
 
 Files: include/elfhacks.h
        src/elfhacks.c
-       src/real_dlsym.c
+       mangohud-next/client/real_dlsym.c
 Copyright: 2007-2008 Pyry Haulos <pyry.haulos@gmail.com>
 License: Zlib
 
