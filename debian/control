@@ -12,6 +12,7 @@ Build-Depends:
  libcap-dev,
  libdbus-1-dev,
  libdrm-dev,
+ libfmt-dev,
  libegl-dev,
  libgbm-dev,
  libgl-dev,

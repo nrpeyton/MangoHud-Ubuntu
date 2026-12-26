@@ -1,0 +1,26 @@
+Description: Support externally packaged fmt in MangoHud Next
+ Ubuntu's system spdlog uses an external fmt library.
+ Use the system-provided fmt headers when SPDLOG_FMT_EXTERNAL
+ is defined, retaining compatibility with bundled fmt.
+Author: Nicholas Peyton <opensource@peyton.org.uk>
+Forwarded: no
+Last-Update: 2026-12-26
+---
+--- a/mangohud-next/server/metrics/metrics.cpp
++++ b/mangohud-next/server/metrics/metrics.cpp
+@@ -6,9 +6,15 @@
+ #include <cctype>
+ #include <algorithm>
+ #include <sys/stat.h>
++#ifdef SPDLOG_FMT_EXTERNAL
++#include <fmt/format.h>
++#include <fmt/args.h>
++#include <fmt/printf.h>
++#else
+ #include <spdlog/fmt/bundled/format.h>
+ #include <spdlog/fmt/bundled/args.h>
+ #include <spdlog/fmt/bundled/printf.h>
++#endif
+ #include "../common/json.h"
+ #include "../common/table_structs.h"
+ #include "../common/helpers.hpp"
