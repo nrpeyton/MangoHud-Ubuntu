@@ -1,0 +1,17 @@
+Description: Correct outdated Meson project version for 0.8.5-rc2
+ The upstream v0.8.5-rc2 release still declares v0.8.5-rc1
+ in meson.build, resulting in incorrect version information
+ when building without upstream Git metadata.
+Author: Nicholas Peyton <opensource@peyton.org.uk>
+Forwarded: no
+Last-Update: 2026-12-26
+---
+--- a/meson.build
++++ b/meson.build
+@@ -1,5 +1,5 @@
+ project('MangoHud',
+   ['c', 'cpp'],
+-  version : 'v0.8.5-rc1',
++  version : 'v0.8.5-rc2',
+   license : 'MIT',
+   meson_version: '>=1.7.0',

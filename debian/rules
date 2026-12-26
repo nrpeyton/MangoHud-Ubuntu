@@ -2,16 +2,25 @@
 
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
+NVML_INCLUDEDIR := $(shell pkg-config --silence-errors --variable=includedir nvidia-ml-13.1)
+
+ifneq ($(NVML_INCLUDEDIR),)
+export CPATH := $(NVML_INCLUDEDIR)
+endif
+
 %:
 	dh $@
 
 override_dh_auto_configure:
 	dh_auto_configure -- \
-        -Duse_system_spdlog=enabled \
-        -Dwith_nvml=disabled \
-        -Dwith_xnvctrl=enabled \
-        -Dwith_wayland=enabled \
-        -Dmangoapp=true \
-        -Dmangohudctl=true \
-        -Dmangoapp=true \
-        -Dmangoplot=enabled
+		-Duse_system_spdlog=enabled \
+		-Dwith_nvml=system \
+		-Dwith_xnvctrl=enabled \
+		-Dwith_x11=enabled \
+		-Dwith_wayland=enabled \
+		-Dwith_dbus=enabled \
+		-Dwith_mangohud_next=true \
+		-Dwith_server=true \
+		-Dmangoapp=true \
+		-Dmangohudctl=true \
+		-Dmangoplot=enabled

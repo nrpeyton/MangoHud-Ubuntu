@@ -1,33 +1,40 @@
 Source: mangohud
 Section: games
 Priority: optional
-Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
-Uploaders:
- Stephan Lachnit <stephanlachnit@debian.org>,
- Ilya Orlov <ilyaorlov124@gmail.com>,
+Maintainer: Nicholas Peyton <opensource@peyton.org.uk>
+XSBC-Original-Maintainer: Debian Games Team <pkg-games-devel@lists.alioth.debian.org>
 Build-Depends:
  debhelper-compat (= 13),
  appstream <!nocheck>,
- meson,
- pkgconf,
+ cuda-nvml-dev-13-1,
  glslang-tools,
- mesa-common-dev,
+ gperf,
+ libcap-dev,
  libdbus-1-dev,
  libdrm-dev,
- libvulkan-dev,
- libopengl-dev,
+ libegl-dev,
+ libgbm-dev,
+ libgl-dev,
  libglfw3-dev,
+ libopengl-dev,
  libspdlog-dev,
- libx11-dev,
+ libvulkan-dev,
  libwayland-dev,
+ libwayland-egl-backend-dev,
+ libx11-dev,
+ libxcb1-dev,
+ libxi-dev,
+ libxkbcommon-dev,
  libxnvctrl-dev,
  libxrandr-dev,
+ libyaml-cpp-dev,
+ mesa-common-dev,
+ meson (>= 1.7.0),
+ pkgconf,
  python3-mako:native,
- libxkbcommon-dev,
+ wayland-protocols,
 Standards-Version: 4.7.2
 Homepage: https://github.com/flightlessmango/MangoHud
-Vcs-Browser: https://salsa.debian.org/games-team/mangohud
-Vcs-Git: https://salsa.debian.org/games-team/mangohud.git
 Description: Vulkan/OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more
  MangoHud is a highly customizable overlay for Vulkan and OpenGL application to
  monitoring FPS, temperatures, CPU/GPU load and more.
