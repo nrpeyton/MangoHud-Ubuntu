@@ -2,6 +2,9 @@
 
 Unofficial amd64 packages based on the Debian Games Team's packaging.
 
+<img width="381" height="342" alt="Screenshot From 2026-12-27 02-12-03-cropped" src="https://github.com/user-attachments/assets/eadf74c6-f63b-4294-9918-b4f42b7b745d" /><br>
+<sub>MangoHud-next</sub>
+
 ## Features
 
 - MangoHud Classic and Next
