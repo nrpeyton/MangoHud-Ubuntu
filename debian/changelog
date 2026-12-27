@@ -1,3 +1,10 @@
+mangohud (0.8.5~rc2+dfsg-0~peyton2) resolute; urgency=medium
+
+  * Require matching versions of mangohudctl and mangoplot.
+  * Move mangoplot to Suggests to avoid unnecessary dependencies.
+
+ -- Nicholas Peyton <opensource@peyton.org.uk>  Sun, 27 Dec 2026 00:03:45 +0000
+
 mangohud (0.8.5~rc2+dfsg-0~peyton1) resolute; urgency=medium
 
   * Update packaging for upstream MangoHud 0.8.5-rc2.

@@ -47,9 +47,9 @@ Depends:
  ${misc:Depends},
  ${shlibs:Depends},
 Recommends:
- mangohudctl,
- mangoplot,
+ mangohudctl (= ${binary:Version}),
 Suggests:
+ mangoplot (= ${source:Version}),
  libxnvctrl0,
  goverlay,
 Description: ${source:Synopsis}
