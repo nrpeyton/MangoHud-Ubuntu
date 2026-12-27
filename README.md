@@ -14,7 +14,7 @@ Unofficial amd64 packages based on the Debian Games Team's packaging.
 
 ## Installation
 
-Download the `mangohud` `.deb` from **Releases** and open it with Ubuntu's package installer.
+Download the `mangohud` `.deb` from [Releases](https://github.com/nrpeyton/MangoHud-Ubuntu/releases) and open it with Ubuntu's package installer.
 
 ## Steam launch options
 
