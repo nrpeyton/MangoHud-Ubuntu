@@ -26,4 +26,10 @@ Download the `mangohud` `.deb` from **Releases** and open it with Ubuntu's packa
 - CPU power monitoring requires additional permissions. See `/usr/share/doc/mangohud/README.Debian`.
 - Updates are manual.
 
-[Upstream MangoHud](https://github.com/flightlessmango/MangoHud)
+## Licence and attribution
+
+- [MangoHud](https://github.com/flightlessmango/MangoHud) — flightlessmango and contributors.
+- Based on the [Debian Games Team's packaging](https://salsa.debian.org/games-team/mangohud) (version 0.8.2~rc2-1).
+- Ubuntu packaging adaptations and build automation — Nicholas Peyton (MIT).
+
+See [debian/copyright](debian/copyright) for copyright and licensing details.
