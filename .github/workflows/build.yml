@@ -1,0 +1,25 @@
+name: Build Ubuntu 26.04 packages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch and verify the pinned upstream DFSG source
+        run: bash ci/fetch.sh
+      - name: Build in Ubuntu 26.04 and check packages
+        run: docker buildx build --progress=plain -f ci/Dockerfile --output type=local,dest=out .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mangohud-resolute-amd64
+          path: out/
+          if-no-files-found: error

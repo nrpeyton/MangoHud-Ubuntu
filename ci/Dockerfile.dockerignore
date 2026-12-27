@@ -1,0 +1,7 @@
+**
+!debian/
+!debian/**
+!ci/
+!ci/source.lock
+!ci/upstream.tar.xz
+!ci/verify.sh
